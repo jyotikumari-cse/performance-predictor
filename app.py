@@ -432,11 +432,6 @@ if page == "Dashboard":
         f"{df['Attendance'].mean():.1f}%"
     )
 
-    col4.metric(
-        "Best Model R²",
-        f"{model_results['R2 Score'].max():.3f}"
-    )
-
     st.divider()
 
     left, right = st.columns(2)
