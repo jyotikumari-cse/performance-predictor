@@ -487,7 +487,7 @@ if page == "Dashboard":
 elif page == "Prediction":
 
     st.markdown(
-        '<div class="main-title">Student Prediction</div>',
+        '<div class="main-title">Performance Prediction</div>',
         unsafe_allow_html=True
     )
 
