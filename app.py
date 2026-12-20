@@ -744,11 +744,6 @@ elif page == "Insights":
         hide_index=True
     )
 
-    st.caption(
-        "R², MAE and RMSE are evaluation measures calculated on a held-out test split."
-    )
-
-
 # ==========================================
 # HISTORY
 # ==========================================
@@ -807,7 +802,7 @@ elif page == "History":
 
 st.markdown("""
 <div class="footer">
-    • STUDENT PERFORMANCE SYSTEM
+    STUDENT PERFORMANCE SYSTEM
     <br><br>
     Built with Python and Streamlit
 </div>
