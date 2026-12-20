@@ -807,7 +807,7 @@ elif page == "History":
 
 st.markdown("""
 <div class="footer">
-    VIOLET • STUDENT PERFORMANCE SYSTEM
+    • STUDENT PERFORMANCE SYSTEM
     <br><br>
     Built with Python and Streamlit
 </div>
