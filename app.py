@@ -383,7 +383,6 @@ with st.sidebar:
             "Dashboard",
             "Prediction",
             "Analytics",
-            "Insights",
             "History"
         ]
     )
@@ -662,67 +661,6 @@ elif page == "Analytics":
     st.plotly_chart(
         fig,
         use_container_width=True
-    )
-
-
-# ==========================================
-# INSIGHTS
-# ==========================================
-
-elif page == "Insights":
-
-    st.markdown(
-        '<div class="main-title">Academic Insights</div>',
-        unsafe_allow_html=True
-    )
-
-    st.markdown(
-        '<div class="sub-title">Key observations from the student dataset.</div>',
-        unsafe_allow_html=True
-    )
-
-    average_attendance = df["Attendance"].mean()
-
-    average_internal = df["Internal Marks"].mean()
-
-    average_previous = df["Previous Marks"].mean()
-
-    average_final = df["Final Marks"].mean()
-
-    col1, col2 = st.columns(2)
-
-    with col1:
-
-        st.metric(
-            "Average Internal Marks",
-            f"{average_internal:.1f}"
-        )
-
-        st.metric(
-            "Average Previous Marks",
-            f"{average_previous:.1f}"
-        )
-
-    with col2:
-
-        st.metric(
-            "Average Final Marks",
-            f"{average_final:.1f}"
-        )
-
-        st.metric(
-            "Average Attendance",
-            f"{average_attendance:.1f}%"
-        )
-
-    st.divider()
-
-    st.subheader("Model Evaluation")
-
-    st.dataframe(
-        model_results,
-        use_container_width=True,
-        hide_index=True
     )
 
 # ==========================================
