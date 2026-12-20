@@ -393,15 +393,6 @@ with st.sidebar:
         ]
     )
 
-    st.divider()
-
-    st.markdown("### ⚡ Model Status")
-
-    st.success("Model Ready")
-
-    st.caption("Demo dataset: 700 records")
-
-
 # ==========================================
 # DASHBOARD
 # ==========================================
