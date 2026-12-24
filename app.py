@@ -5,6 +5,7 @@ import plotly.express as px
 
 from sklearn.model_selection import train_test_split
 from sklearn.pipeline import Pipeline
+from sklearn.preprocessing import StandardScaler
 
 # ==========================================
 # PAGE CONFIGURATION
