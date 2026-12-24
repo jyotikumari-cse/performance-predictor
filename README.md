@@ -1,5 +1,7 @@
 # Student Performance Predictor
 
+Link: https://performance-predictor-insights.streamlit.app/
+
 An intelligent academic analytics and machine learning web application built with **Python**, **Scikit-learn**, **Plotly**, and **Streamlit**. The system predicts a student's estimated final examination marks from their attendance percentage, internal assessment marks, and previous examination scores while providing visual cohort analytics and evidence-based academic insights.
 
 ---
